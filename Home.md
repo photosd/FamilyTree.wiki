@@ -14,7 +14,7 @@ Do zbudowania części wizualnej użyty jest framework Angular2. Część serwer
 
 ## Implementacja
 
-Aplikacja jest tworzona w taki sposób, żeby możliwe było jak najszybsze stworzenie podstawowej jej części, czyli przykładowo:
+Aplikacja jest tworzona w taki sposób, żeby możliwe było jak najszybsze stworzenie podstawowej jej części, bez przedwczesnego zagłębiania się w szczegóły, czyli przykładowo:
 * założenie bazy danych (tylko podstawowe tabele i zależności)
 * zaprojektowanie struktur do przekazywania danych do podstawowego widoku
 * stworzenie aplikacji PHP tworzącej podstawowe zapytania SQL służące do wyciągania z bazy informacji służących do wypełnienia danymi struktury dotyczącej podstawowego widoku
@@ -27,6 +27,11 @@ Aplikacja jest tworzona w taki sposób, żeby możliwe było jak najszybsze stwo
     * dzieci z powiązaniem do konkretnego związku z określonym partnerem
     * możliwość edycji
         * z jednoczesnym zaprojektowaniem obsługi po stronie PHP
+
+Po osiągnięciu celu jakim jest podstawowe działanie zajmiemy się:
+* dodawaniem dodatkowych możliwości oraz definiowaniem szczegółów
+* projektowaniem oraz poprawianiem wyglądu oraz ogólnego układu aplikacji
+* optymalizacją działania
 
 ### Baza danych
 
