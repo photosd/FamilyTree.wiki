@@ -14,6 +14,20 @@ Do zbudowania części wizualnej użyty jest framework Angular2. Część serwer
 
 ## Implementacja
 
+Aplikacja jest tworzona w taki sposób, żeby możliwe było jak najszybsze stworzenie podstawowej jej części, czyli przykładowo:
+* założenie bazy danych (tylko podstawowe tabele i zależności)
+* zaprojektowanie struktur do przekazywania danych do podstawowego widoku
+* stworzenie aplikacji PHP tworzącej podstawowe zapytania SQL służące do wyciągania z bazy informacji służących do wypełnienia danymi struktury dotyczącej podstawowego widoku
+* stworzenie formularza do wprowadzania informacji o osobach (różne tryby relacji z inną osobą: dodanie osoby jako partnera, dziecko innej osoby, rodzic lub bez żadnych powiązań)
+    * stworzenie w PHP obsługi formularzy opisanych powyżej
+* stworzenie podstawowego widoku z podziałem na sekcje
+    * dane wybranej osoby, którą jesteśmy zainteresowani i chcemy poznać jej relacje z innymi osobami
+    * rodzice
+    * partnerzy
+    * dzieci z powiązaniem do konkretnego związku z określonym partnerem
+    * możliwość edycji
+        * z jednoczesnym zaprojektowaniem obsługi po stronie PHP
+
 ### Baza danych
 
 ![Database model](http://photosd.webd.pl/useful_photos/databaseModel.png)
