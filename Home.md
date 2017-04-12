@@ -35,5 +35,5 @@ Po osiągnięciu celu jakim jest podstawowe działanie zajmiemy się:
 
 ### Baza danych
 
-![Database model](http://photosd.webd.pl/useful_photos/databaseModel.png)
+![database model](https://github.com/photosd/FamilyTree/blob/master/database/databaseModel.png)
 
