@@ -1,4 +1,4 @@
-#FamilyTree - drzewo rodzinne
+# FamilyTree - drzewo rodzinne
 
 ## Opis programu
 
