@@ -1,0 +1,1 @@
+# Struktury danych przesyłane do warstwy wizualnej
